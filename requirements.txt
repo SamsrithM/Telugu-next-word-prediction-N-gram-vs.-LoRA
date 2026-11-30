@@ -1,0 +1,16 @@
+<CodeBlock language="text" editable>
+torch
+transformers
+peft
+accelerate
+datasets
+bitsandbytes
+sentencepiece
+pyyaml
+numpy
+pandas
+scipy
+tqdm
+gradio
+huggingface_hub
+</CodeBlock>

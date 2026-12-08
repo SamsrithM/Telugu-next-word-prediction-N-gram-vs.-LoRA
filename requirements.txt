@@ -1,4 +1,3 @@
-<CodeBlock language="text" editable>
 torch
 transformers
 peft
@@ -13,4 +12,3 @@ scipy
 tqdm
 gradio
 huggingface_hub
-</CodeBlock>
